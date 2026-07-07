@@ -1,0 +1,14 @@
+com\restaurante\domain\entity\Pedido.class
+com\restaurante\domain\enums\StatusPedido.class
+com\restaurante\domain\Cliente.class
+com\restaurante\domain\entity\Produto.class
+com\restaurante\domain\enums\StatusItemPedido.class
+com\restaurante\domain\enums\StatusPagamento.class
+com\restaurante\SistemaRestauranteApplication.class
+com\restaurante\domain\entity\Mesa.class
+com\restaurante\domain\entity\PedidoItem.class
+com\restaurante\domain\entity\CategoriaProduto.class
+com\restaurante\domain\entity\Pagamento.class
+com\restaurante\domain\entity\FechamentoConta.class
+com\restaurante\domain\enums\FormaPagamento.class
+com\restaurante\domain\enums\StatusMesa.class
